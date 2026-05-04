@@ -1,0 +1,15 @@
+{
+  "name": "orcushq/orcuspay-codeigniter",
+  "description": "CodeIgniter integration for Orcuspay.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "OrcusPay\\CodeIgniter\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.4",
+    "orcushq/orcuspay-php": "^1.0"
+  }
+}
